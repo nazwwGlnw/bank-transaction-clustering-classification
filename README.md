@@ -31,4 +31,4 @@ Dataset yang digunakan adalah versi modifikasi dari *Bank Transaction Dataset fo
 ## 🚀 Cara Menjalankan
 1. *Clone* repositori ini:
    ```bash
-   git clone [https://github.com/username-kamu/nama-repo-kamu.git](https://github.com/username-kamu/nama-repo-kamu.git)
+   git clone [https://github.com/nazzwwGlnw/bank-transaction-clustering-classification.git](https://github.com/username-kamu/nama-repo-kamu.git)
